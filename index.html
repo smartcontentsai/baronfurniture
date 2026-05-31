@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>BARON FURNITURE YEREVAN | MOBILE-FIRST ARCHITECTURAL CORE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SYSTEM LAYER: PRELOADER -->
+    <div id="luxury-preloader">
+        <div class="preloader-wrap">
+            <div class="preloader-logo-zone">
+                <div class="gold-pulse-ring"></div>
+                <div class="preloader-logo-img"></div>
+            </div>
+            <h1 class="preloader-title">BARON</h1>
+            <p class="preloader-subtitle">YEREVAN</p>
+            <div class="progress-bar-container">
+                <div class="progress-bar-fill" id="preloader-progress"></div>
+            </div>
+            <div class="loading-status">ՕՊՏԻՄԱԼԱՑՈՒՄ <span class="status-pct" id="preloader-percentage">0%</span></div>
+        </div>
+    </div>
+
+    <!-- BACKGROUND GRAPHICS LAYER -->
+    <canvas id="webgl-render-canvas"></canvas>
+    <div class="cinematic-effects-container">
+        <div class="lens-vignette"></div>
+        <div class="film-grain"></div>
+    </div>
+
+    <!-- BRANDING NAVIGATION HEADER -->
+    <header class="luxury-header">
+        <div class="header-blur-bg"></div>
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="#" class="logo-link">
+                    <span class="logo-text">
+                        BARON
+                        <small>FURNITURE</small>
+                    </span>
+                </a>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#" class="nav-item active" data-target="0">ԳԼԽԱՎՈՐ</a></li>
+                    <li><a href="#" class="nav-item" data-target="1">ՀԱՎԱՔԱԾՈՒ</a></li>
+                    <li><a href="#" class="nav-item" data-target="2">ԱՐՏԱԴՐՈՒԹՅՈՒՆ</a></li>
+                    <li><a href="#" class="nav-item" data-target="3">ԼՈԳԻՍՏԻԿԱ</a></li>
+                    <li><a href="#" class="nav-item" data-target="4">ԿՈՆՏԱԿՏ</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+37410000000" class="header-phone-btn">
+                    <span>+374 (10) 00-00-00</span>
+                </a>
+                <button class="menu-toggle-btn" id="mobile-menu-trigger" aria-label="Մենյու">
+                    <span class="line-t"></span>
+                    <span class="line-m"></span>
+                    <span class="line-b"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENT DISPLAY RIG -->
+    <main id="cinematic-ui-wrapper">
+        
+        <!-- PANEL 0: HERO INTRODUCTION -->
+        <section class="story-panel active" data-index="0">
+            <div class="panel-inner-content">
+                <span class="panel-tagline">ԱՐՎԵՍՏԻ ԵՎ ՃԱՐՏԱՐԱՊԵՏՈՒԹՅԱՆ ՍԻՆԹԵԶ</span>
+                <h2 class="panel-title-large">ԲԱՑԱՌԻԿՈՒԹՅԱՆ <br><span class="gold-text">ՆՈՐ ԴԱՐԱՇՐՋԱՆ</span></h2>
+                <div class="title-separator-line"></div>
+                <p class="panel-description">Բարոն Կահույքի սրահը ներկայացնում է Երևանում անհատական մոդելավորման և էլիտար կահույքի բարձրագույն կատարելությունը:</p>
+                <div class="cta-wrapper">
+                    <a href="#" class="cta-luxury-btn">ՈՒՍՈՒՄՆԱՍԻՐԵԼ ՄՈԴԵԼՆԵՐԸ</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PANEL 1: COLLECTIONS -->
+        <section class="story-panel" data-index="1">
+            <div class="panel-inner-content">
+                <span class="panel-tagline">ՆՅՈՒԹԻ ԿԱՏԱՐԵԼՈՒԹՅՈՒՆ</span>
+                <h2 class="panel-title-large">ՊՐԵՄԻՈՒՄ <br><span class="gold-text">ՀԱՎԱՔԱԾՈՒ</span></h2>
+                <div class="title-separator-line"></div>
+                <p class="panel-description">Մարմար, բնական ընկուզենու փայտ, արույր և ձեռքով մշակված մետաղներ՝ ընտրված եվրոպական լավագույն հանքերից ու անտառներից:</p>
+                <div class="texture-details-grid">
+                    <div class="grid-item-detail">
+                        <span class="detail-num">01</span>
+                        <span class="detail-text">Իտալական Մարմար</span>
+                    </div>
+                    <div class="grid-item-detail">
+                        <span class="detail-num">02</span>
+                        <span class="detail-text">Արքայական Ընկուզենի</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PANEL 2: INTERACTIVE MATRIX -->
+        <section class="story-panel" data-index="2">
+            <div class="panel-inner-content">
+                <span class="panel-tagline">ԹՎԱՅԻՆ ՄՈԴԵԼԱՎՈՐՈՒՄ</span>
+                <h2 class="panel-title-large">3D ՄՈԴԵԼՆԵՐԻ <br><span class="gold-text">ԻՆՏԵՐԱԿՏԻՎ ՏԻՐՈՒՅԹ</span></h2>
+                <div class="title-separator-line"></div>
+                <p class="panel-description">Մեր ինժեներական կենտրոնը թույլ է տալիս տեսնել ձեր ապագա կահույքի յուրաքանչյուր միլիմետրը եռաչափ տիրույթում նախքան արտադրելը:</p>
+                <div class="interactive-interactive-box">
+                    <p class="box-notice">💡 Շարժեք մկնիկը կամ հպվեք էկրանին՝ տարածության մասնիկների իներցիոն դաշտը կառավարելու համար:</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PANEL 3: LOGISTICS -->
+        <section class="story-panel" data-index="3">
+            <div class="panel-inner-content">
+                <span class="panel-tagline">ԱՆՍԱՀՄԱՆԱՓԱԿ ԼՈԳԻՍՏԻԿԱ</span>
+                <h2 class="panel-title-large">ԳԼՈԲԱԼ <br><span class="gold-text">ԱՌԱՔՈՒՄ</span></h2>
+                <div class="title-separator-line"></div>
+                <p class="panel-description">Անվտանգ և երաշխավորված տեղափոխում ու տեղադրում պրոֆեսիոնալ թիմի կողմից Հայաստանի ողջ տարածքում և արտերկրում:</p>
+                <div class="shipping-badge">
+                    <span class="badge-text">✨ 100% ԱՊԱՀՈՎԱԳՐՎԱԾ ԱՌԱՔՈՒՄ</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PANEL 4: CONTACT -->
+        <section class="story-panel" data-index="4">
+            <div class="panel-inner-content">
+                <span class="panel-tagline">ԱՆՀԱՏԱԿԱՆ ԽՈՐՀՐԴԱՏՎՈՒԹՅՈՒՆ</span>
+                <h2 class="panel-title-large">ՍՏԵՂԾԵՆՔ <br><span class="gold-text">ՁԵՐ ՄՈԴԵԼԸ</span></h2>
+                <div class="title-separator-line"></div>
+                <div class="luxury-contact-card">
+                    <a href="tel:+37410000000" class="contact-block-link">
+                        <span class="label">ԶԱՆԳԱՀԱՐԵԼ ՀԻՄԱ</span>
+                        <span class="value">+374 (10) 00-00-00</span>
+                    </a>
+                    <div class="social-messaging-grid">
+                        <a href="https://viber.com" target="_blank" class="msg-box">Viber</a>
+                        <a href="https://whatsapp.com" target="_blank" class="msg-box">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SYSTEM LAYER: TIMELINE INDICATOR -->
+    <div class="luxury-timeline">
+        <div class="timeline-track">
+            <div class="timeline-progress-bar" id="timeline-indicator"></div>
+        </div>
+        <div class="timeline-nodes">
+            <div class="timeline-node active" data-target="0"><span class="node-num">01</span></div>
+            <div class="timeline-node" data-target="1"><span class="node-num">02</span></div>
+            <div class="timeline-node" data-target="2"><span class="node-num">03</span></div>
+            <div class="timeline-node" data-target="3"><span class="node-num">04</span></div>
+            <div class="timeline-node" data-target="4"><span class="node-num">05</span></div>
+        </div>
+    </div>
+
+    <!-- INTERACTIVE WHEEL CONTROLLERS -->
+    <div class="navigation-scroller-wheels">
+        <button class="wheel-btn" id="wheel-prev" aria-label="Վերև">↑</button>
+        <button class="wheel-btn" id="wheel-next" aria-label="Ներքև">↓</button>
+    </div>
+
+    <!-- SCREEN FOOTER -->
+    <footer class="cinematic-footer">
+        <div class="footer-left">© 2026 BARON FURNITURE YEREVAN.</div>
+        <div class="footer-right">CRAFTSMANSHIP</div>
+    </footer>
+
+    <!-- MOBILE OVERLAY NAVIGATION MENU -->
+    <div class="mobile-overlay-menu" id="mobile-menu-overlay">
+        <div class="mobile-menu-bg"></div>
+        <div class="mobile-menu-content">
+            <ul class="mobile-nav-list">
+                <li><a href="#" class="mobile-nav-item active" data-target="0">ԳԼԽԱՎՈՐ</a></li>
+                <li><a href="#" class="mobile-nav-item" data-target="1">ՀԱՎԱՔԱԾՈՒ</a></li>
+                <li><a href="#" class="mobile-nav-item" data-target="2">ԱՐՏԱԴՐՈՒԹՅՈՒՆ</a></li>
+                <li><a href="#" class="mobile-nav-item" data-target="3">ԼՈԳԻՍՏԻԿԱ</a></li>
+                <li><a href="#" class="mobile-nav-item" data-target="4">ԿՈՆՏԱԿՏ</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
